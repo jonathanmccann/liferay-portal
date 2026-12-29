@@ -297,6 +297,16 @@ public class RedirectEntryLocalServiceWrapper
 			groupId, sourceURL, updateLastOccurrenceDate);
 	}
 
+	@Override
+	public com.liferay.redirect.model.RedirectEntry
+		fetchRedirectEntryByExternalReferenceCode(
+			String externalReferenceCode, long groupId) {
+
+		return _redirectEntryLocalService.
+			fetchRedirectEntryByExternalReferenceCode(
+				externalReferenceCode, groupId);
+	}
+
 	/**
 	 * Returns the redirect entry matching the UUID and group.
 	 *
@@ -463,6 +473,17 @@ public class RedirectEntryLocalServiceWrapper
 		return _redirectEntryLocalService.getRedirectEntry(redirectEntryId);
 	}
 
+	@Override
+	public com.liferay.redirect.model.RedirectEntry
+			getRedirectEntryByExternalReferenceCode(
+				String externalReferenceCode, long groupId)
+		throws com.liferay.portal.kernel.exception.PortalException {
+
+		return _redirectEntryLocalService.
+			getRedirectEntryByExternalReferenceCode(
+				externalReferenceCode, groupId);
+	}
+
 	/**
 	 * Returns the redirect entry matching the UUID and group.
 	 *
@@ -551,4 +572,4 @@ public class RedirectEntryLocalServiceWrapper
 	private RedirectEntryLocalService _redirectEntryLocalService;
 
 }
-// LIFERAY-SERVICE-BUILDER-HASH:-1828156911
+// LIFERAY-SERVICE-BUILDER-HASH:-1031138357

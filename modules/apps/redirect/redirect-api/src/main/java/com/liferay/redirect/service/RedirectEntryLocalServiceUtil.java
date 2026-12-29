@@ -263,6 +263,13 @@ public class RedirectEntryLocalServiceUtil {
 			groupId, sourceURL, updateLastOccurrenceDate);
 	}
 
+	public static RedirectEntry fetchRedirectEntryByExternalReferenceCode(
+		String externalReferenceCode, long groupId) {
+
+		return getService().fetchRedirectEntryByExternalReferenceCode(
+			externalReferenceCode, groupId);
+	}
+
 	/**
 	 * Returns the redirect entry matching the UUID and group.
 	 *
@@ -404,6 +411,14 @@ public class RedirectEntryLocalServiceUtil {
 		return getService().getRedirectEntry(redirectEntryId);
 	}
 
+	public static RedirectEntry getRedirectEntryByExternalReferenceCode(
+			String externalReferenceCode, long groupId)
+		throws PortalException {
+
+		return getService().getRedirectEntryByExternalReferenceCode(
+			externalReferenceCode, groupId);
+	}
+
 	/**
 	 * Returns the redirect entry matching the UUID and group.
 	 *
@@ -475,4 +490,4 @@ public class RedirectEntryLocalServiceUtil {
 			RedirectEntryLocalService.class);
 
 }
-// LIFERAY-SERVICE-BUILDER-HASH:-1769295511
+// LIFERAY-SERVICE-BUILDER-HASH:1725932483
